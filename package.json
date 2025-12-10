@@ -4,7 +4,8 @@
 	"description": "Anglara practical task",
 	"main": "dist/app.js",
 	"scripts": {
-		"test": "tsc && nodemon dist/app.js",
+		"test": "jest",
+		"dev": "tsc && nodemon dist/app.js",
 		"start": "tsc && node dist/app.js"
 	},
 	"keywords": [],
@@ -20,12 +21,17 @@
 		"typeorm": "^0.3.21"
 	},
 	"devDependencies": {
-		"@types/node": "^22.15.14",
 		"@types/bcryptjs": "^3.0.0",
 		"@types/cors": "^2.8.17",
 		"@types/express": "^4.17.1",
+		"@types/jest": "^29.5.14",
 		"@types/jsonwebtoken": "^9.0.9",
 		"@types/mongoose": "^5.11.97",
+		"@types/node": "^22.15.14",
+		"@types/supertest": "^6.0.3",
+		"jest": "^29.7.0",
+		"mongodb-memory-server": "^10.1.4",
+		"supertest": "^7.1.1",
 		"typescript": "^5.8.3"
 	}
 }
